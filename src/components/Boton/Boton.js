@@ -1,27 +1,10 @@
-import React, {Component} from "react";
 import './Boton.css';
 
-export default class Boton extends Component{
-    
-    constructor(props){
-        super(props);
+export default function Boton({clase="btn-general", children}){
 
-        this.state ={
-
-        }
-    }
-    
-
-    render(){
-        return(
-            <button className={this.props.clase}>
-                {this.props.children}           
-            </button>
-        );
-    }
-
-}
-
-Boton.defaultProps ={
-    clase: "btn-general"
+    return(
+        <button className={clase}>
+            {children}           
+        </button>
+    );
 }

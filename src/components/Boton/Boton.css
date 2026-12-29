@@ -109,3 +109,7 @@ button{
   cursor: pointer;
   fill: #000000; 
 }
+
+.btn-add-cancion, .btn-quitar-cancion{
+  color: #b1b1b1;
+}

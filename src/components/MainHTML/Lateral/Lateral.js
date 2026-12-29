@@ -1,17 +1,9 @@
-import { Component } from "react";
+import './Lateral.css'
 
-export default class Lateral extends Component{
-    constructor(props){
-        super(props);
-        
-        this.state = {}
-    }
-
-    render(){
-        return(
-            <section className={this.props.clase}>
-                {this.props.children}
-            </section>
-        );
-    }
+export default function Lateral({clase, children}){
+    return(
+        <section className={clase}>
+            {children}
+        </section>
+    );
 }

@@ -1,0 +1,59 @@
+.Central{
+  background-color: #161616;
+  box-sizing: border-box;
+  margin: .5rem .25rem .5rem .25rem;
+  position: relative;
+  overflow: hidden;
+
+  .area-portada{
+    background: url(../../../assets/banner.jpg);
+    background-size: cover;
+    height: 34%;
+    color: #fefefe;
+
+    display: flex;
+
+    .area-portada__datos{
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      margin: 1rem;
+
+      .p{
+        display: inline-block;
+      }
+      h1{
+        font-size: 4.2rem;
+        display: inline-block;
+      }
+      .subtitulo{
+        font-size: .9rem;
+      }
+    }
+  }
+  
+  .ambient-blur-bg{
+    position: absolute;
+    width: 104%;
+    height: 4.5rem; 
+    object-fit: cover;
+    filter: blur(48px) saturate(1.4) brightness(0.65);
+    pointer-events: none;
+    z-index: 100;
+  }
+  .area-canciones{
+    margin: 1.5rem;
+    box-sizing: border-box;
+
+    .area-canciones__list{
+      list-style: none;
+      max-width: 85%;
+    }
+  }
+}
+
+.song-area{
+    margin: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+  }

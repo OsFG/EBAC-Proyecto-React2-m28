@@ -1,0 +1,76 @@
+.Lateral-izq{
+  background-color: #161616;
+  box-sizing: border-box;
+  margin: .5rem .25rem .5rem .5rem;
+
+  .lat-izq__submenu{
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+    margin-left: .9rem;
+
+    .lat-izq__opciones1{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 1rem;
+
+      .titulo-lat-izq{        
+        color: #fefefe;
+      }
+
+      .btns-ops1{
+        display: flex;
+        gap: .5rem;
+      }
+    }
+  }
+
+  .song-area{
+    margin: 1.2rem;
+    display: flex;
+
+    .song-tarjeta{
+      .datos-cancion{ 
+        h5, p{
+            color: #5ebf74;
+        }
+      }
+      img{
+        width: 4rem;
+      }
+    }
+  }
+
+}
+
+
+.Lateral-der{
+  background-color: #161616;
+  box-sizing: border-box;
+  margin: .5rem .5rem .5rem .25rem;
+    
+    .lat-der-titulo{
+      position: absolute;
+      color: #ffffff;
+      z-index: 10;
+      display: inline;
+      margin: 1.2rem;
+    }
+
+    .fondo{
+      position: relative;
+
+      .poster-lat-der{
+        max-width: 100%;
+        object-fit: cover;
+      }
+    } 
+
+    .fondo::after{
+      content: "";
+      position: absolute;
+      inset: 0; 
+      background: linear-gradient(to bottom,rgba(0, 0, 0, 0.1) 0%,rgba(0, 0, 0, 0.85) 100%);
+    }
+}
